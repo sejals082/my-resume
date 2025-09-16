@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap" rel="stylesheet">
+
+    <style>
+        body
+        .instagram-font {
+            font-family: 'grand hotel', cursive;
+            margin-bottom: 20px;
+        }
+
+        .facebook-login {
+            color: #416fd2;
+            font-weight: 600;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #8e8e8e;
+            margin: 20px;
+            font-weight: 500;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background-color: #dbdbdb;
+            margin: 20px;
+        }
+
+        .footer-links a {
+            margin: 0 5px;
+            color: #8e8e8e;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .language-selector {
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-4 border rounded p-4 shadow">
+                <h1 class="display-6 text-center instagram-font">Instagram</h1>
+                <div class="form-floating">
+                    <input type="text" class="form-control" id="username"
+                        placeholder="Phone number,username or email address">
+                    <label for="username" class="form label">Enter username</label>
+                </div>
+                <div class="form-floating mt-2">
+                    <input type="text" class="form-control" id="password" placeholder="Enter Password">
+                    <label for="username" class="form label">Enter Password</label>
+                </div>
+                <button type="button" class="btn btn-primary mt-2 w-100">Login</button>
+            </div>
+
+            <div class="divider mt-3"><span>OR</span></div>
+
+            <div class="text-center mb-2 mt-4 facebook-login">
+                <img src="/Users/sejal028/Downloads/facebook img.png" width="17" height="20">
+                Login with Facebook
+            </div>
+
+            <div class="text-center mt-2">Forgotten your password?</div>
+
+            <div class="text-center mt-5">
+                Don't have an account?
+                <a href="#" style="color:#4027b9; font-weight: 600;">Sign up</a>
+            </div>
+
+            <footer class="mt-5">
+                <div class="text-center footer-links">
+                    <a href="#">Meta</a>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">Help</a>
+                    <a href="#">API</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Locations</a>
+                    <a href="#">Instagram Lite</a>
+                    <a href="#">Threads</a>
+                    <a href="#">Contact uploading and non-users</a>
+                    <a href="#">Meta Verified</a>
+                </div>
+
+                <div class="language-selector mt-2">
+                    English (UK) &#x25BE;
+                    2025 Instagram from Meta
+                </div>
+            </footer>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

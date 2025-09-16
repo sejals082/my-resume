@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+</body>
+
+<script>
+
+//Types of Variables:
+//1.Global Variable--> These are those variables which are accesible anywhere in a function and outside a function
+//2.Local Variable--> These are those Variables are accessible only within a function
+
+//global
+let a="Hello";
+
+function f1()
+{
+    //local
+    let b="Welcome";
+    console.log("Inside a function:"+a);
+    console.log("Inside a function:"+b);
+
+}
+
+f1();
+console.log("Outside a function:"+a);
+console.log("Outside a function:"+b);
+
+ 
+</script>
+
+</html>

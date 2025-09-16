@@ -1,0 +1,149 @@
+<html>
+    <head>
+        <title>
+            website look
+        </title>
+        <link rel="stylesheet" type="text/css" href="1.css">
+    </head>
+    <body>
+        <div class="wrapper">
+            <header>
+                <img src="/Users/sejal028/Downloads/VOLVO1 .png" height="250px" width="300px">
+                <h1 class="name">VOLVO CARS INDIA</h1>
+            </header>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Cars</a>
+                    <ul>
+                        <li><a href="#">XC90</a></li>
+                        <li><a href="#">XC60</a></li>
+                        <li><a href="#">S90</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="slider">SLIDER PORTION</div>
+            <section>THIS IS MY MAIN CONTENT</section>
+            <aside>SIDEBAR</aside>
+            <footer>THIS IS FOOTER AREA</footer>
+
+        </div>
+    </body>
+</html>
+<style>
+    * {
+        margin:0px;
+        padding:0px;
+    }
+    .wrapper {
+        border: 5px white ridge;
+        height:auto;
+        width:1200px;
+        overflow:hidden;
+        margin:auto;
+    }
+    
+    header {
+        border:5px bisque;
+        height:250px;
+        width:inherit;
+        background-color:rgb(255, 141, 158);
+    }
+    .name {
+        font-size:60px;
+        float: right;
+        margin-top: 80px;
+        margin-right: 10px;
+    }
+
+    nav {
+        border:5px wheat;
+        height:55px;
+        width:inherit;
+        background-color:rgb(255, 185, 198);
+        text-align:center;
+    }
+
+    nav ul {
+        list-style:none;
+    }
+
+    nav ul li {
+        border:2px palevioletred;
+        height: 50px;
+        width: 95px;
+        background-color: white;
+        display: inline-block;
+        text-align: center;
+        font-size: 18px;
+        line-height: 45px;
+        font-weight: bold;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: rgb(11, 11, 12);
+    }
+
+    .slider {
+        border:5px wheat;
+        height:300px;
+        width:inherit;
+        background-color:rgb(255, 167, 181);
+    }
+
+    section {
+        border:5px peachpuff;
+        height:600px;
+        width:800px;
+        float:left;
+        background-color:rgb(254, 203, 211);
+    }
+
+    aside {
+        border:5px pink ridge;
+        height:600;
+        width:380;
+        float:left;
+        background-color:pink;
+    }
+
+    footer {
+        border:5px peachpuff;
+        height:60px;
+        width:inherit;
+        float:left;
+        background-color:rgb(255, 216, 223);
+    }
+
+    nav ul li:hover {
+        background-color:palevioletred;
+        border: 4px green;
+    }
+
+    nav ul li a:hover {
+        color: blue;
+    }
+
+    nav li ul {
+        display:flex;
+    }
+    
+    nav li:hover ul {
+        display:block;
+        position:absolute;
+        margin-top: 10px;
+        margin-left: -2px;
+    }
+
+    nav li:hover li {
+        float:none;
+        display: block;
+    }
+
+</style>
+    </html>

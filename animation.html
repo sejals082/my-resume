@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS Box Animation</title>
+        <style>
+            body {
+                margin: 0;
+                height: 100vh;
+                overflow: hidden;
+                position: relative;
+            }
+    
+        div
+            {
+            height: 200px;
+            width: 200px;
+            border: 2px palevioletred;
+            position: absolute;
+            animation-name: myanimation;
+            animation-duration: 2s;
+            animation-direction: alternate;
+            animation-iteration-count: calc(2+2);
+        }
+        @keyframes myanimation {
+            0% {
+                left: 0px;
+                top: 0px;
+                background-color: pink;
+            }
+            25% {
+                background-color: bisque;
+                left: 87%;
+                top:70%;
+            }
+            50% {
+                background-color: plum;
+                left: 0px;
+                top: 70%;
+            }
+            75% {
+                background-color: thistle;
+                left: 87%;
+                top:0%;
+            }
+            100% {
+                background-color: antiquewhite;
+                left:0%;
+                top:0%;
+            }
+        }
+        
+    </style>
+    </head>
+    <body>
+        <div></div> 
+    </body>
+
+</html>

@@ -1,0 +1,32 @@
+<!-- Object- Its advance version of Array
+ - It stores value in key value pair
+ - It declared as { }    -->
+<script>
+
+    let Student = ["Raj", "Mahesh"];
+
+    let SObject = {
+        "name": "Raj",
+        "Age": 25,
+        "mono": 765434567887,
+        "hobies": ["Trekking", "Travel"], //Array in Object
+        "address": { "city": "Pune", "country": "India", "state": ["MH", "GJ"] }//object in object
+    }
+
+    console.log(SObject);
+
+    console.log(SObject.name)
+
+    console.log(SObject.hobies)
+
+    console.log(SObject.address.state)
+
+    //Print only Keys and Print only Values.
+    //how to remove any key from object
+
+    console.log("mono" in SObject)
+
+
+
+
+</script>
